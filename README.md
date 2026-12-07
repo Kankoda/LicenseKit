@@ -4,9 +4,9 @@
 
 <p align="center">
     <img src="https://img.shields.io/github/v/release/LicenseKit/LicenseKit?color=%2300550&sort=semver" alt="Version" />
-    <img src="https://img.shields.io/badge/Swift-6.0-orange.svg" alt="Swift 6.1" />
+    <img src="https://img.shields.io/badge/Swift-6.2-orange.svg" alt="Swift 6.2" />
     <a href="https://kankoda.github.io/LicenseKit"><img src="https://img.shields.io/badge/documentation-web-blue.svg" alt="Documentation" /></a>
-    <a href="https://kankoda.com/licensekit"><img src="https://img.shields.io/badge/license-commercial-yellow.svg" alt="Pricing" /></a>
+    <a href="https://kankoda.com/licensekit"><img src="https://img.shields.io/badge/license-commercial-red.svg" alt="Commercially Licensed" /></a>
 </p>
 
 
@@ -29,18 +29,13 @@ LicenseKit can be installed with the Swift Package Manager:
 https://github.com/Kankoda/LicenseKit.git
 ```
 
-
-
-## Pricing
-
-LicenseKit requires a commercial license to be used. It's free to start using, and affordable to scale. You can sign up for a license or try out a free, unlimited trial from the [LicenseKit website][Website].
-
+This package requires a license to be used. You can sign up for a free or paid license from the [website][Website], then register it as described in the [getting-started guide][Getting-Started].
 
 
 
 ## Getting started
 
-The [getting-started guide][Getting-Started] article describes how to get started with LicenseKit. The [Licenses][Licenses] article then digs deeper and explains the license model, [License Services][License-Services] the available services, and [License Files][License-Files] how to generate encrypted license files.
+The [getting-started guide][Getting-Started] article describes how to get started with LicenseKit. The [Licenses][Licenses] article digs deeper on the license model, [License Services][License-Services] on the available services, and [License Files][License-Files] on how to generate encrypted license files.
 
 
 
@@ -58,14 +53,7 @@ The demo app lets you try out the library on iOS and macOS. Just open and run th
 
 ## Contact
 
-LicenseKit is property of Kankoda:
-
-* [E-mail][Email]
-* [Website][Website]
-* [Bluesky][Bluesky]
-* [Mastodon][Mastodon]
-
-Reach out if you have any questions, want to sign up for a license, or need help in any way.
+This package is developed by [Kankoda][Website] in Stockholm, Sweden. Feel free to [reach out][email] if you have any questions or feedback, or if you need support integrating this package into your app.
 
 
 
@@ -76,16 +64,13 @@ LicenseKit is closed source. See the [LICENSE][License] file for more info.
 
 
 [Email]: mailto:info@kankoda.com
-[Website]: https://kankoda.com/licensekit
-[GitHub]: https://github.com/kankoda
-
-[Bluesky]: https://bsky.app/profile/kankoda.bsky.social
-[Twitter]: https://twitter.com/kankodahq
-[Mastodon]: https://mastodon.social/@kankoda
+[Kankoda]: https://kankoda.com
+[Website]: https://kankoda.com/onboardingkit
 
 [Documentation]: https://kankoda.github.io/LicenseKit/documentation/licensekit
 [Getting-Started]: https://kankoda.github.io/LicenseKit/documentation/licensekit/getting-started-article
 [License]: https://github.com/Kankoda/LicenseKit/blob/main/LICENSE
+[LicenseStore]: https://kankoda.gumroad.com/onboardingkit
 
 [Licenses]: https://kankoda.github.io/LicenseKit/documentation/licensekit/licenses-article
 [License-Services]: https://kankoda.github.io/LicenseKit/documentation/licensekit/license-services-article

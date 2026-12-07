@@ -11,6 +11,12 @@ These release notes cover the current major version. See older versions for olde
 
 
 
+## 2.4.1 - 2.4.2
+
+This version adds a new `Starter` license tier and increases the internal license cap. 
+
+
+
 ## 2.4
 
 This version adds new license registration and validation views.
