@@ -13,11 +13,11 @@
 
 # LicenseKit
 
-LicenseKit is a Swift SDK that lets you protect your software with commercial licenses on all major Apple platforms (iOS, macOS, tvOS, watchOS & visionOS). You can use it require a license to use your software.
+LicenseKit is a Swift SDK that lets you protect your software with commercial licenses on all major Apple platforms. Use it to replace app IAPs and subscriptions and to protect access to your SDKs.
 
-LicenseKit lets you add licenses with code, read licenses from CSV and encrypted files, integrate with any 3rd party API, like Gumroad, etc. Licenses can be validated on expiration date, bundle IDs, features, platforms, environments, etc. 
+LicenseKit lets you define and validate license, generate encypted license files, integrate with 3rd party APIs like Gumroad, etc. Licenses can be validated on expiration date, bundle IDs, features, platforms, environments, etc. 
 
-LicenseKit can cache licenses to handle connectivity loss, and combine multiple sources for flexible and thread-safe license validation.
+LicenseKit can use caching to handle connectivity loss, and combine multiple sources for flexible license validation.
 
 
 
@@ -33,15 +33,9 @@ This package requires a license to be used. You can sign up for a free or paid l
 
 
 
-## Getting started
-
-The [getting-started guide][Getting-Started] article describes how to get started with LicenseKit. The [Licenses][Licenses] article digs deeper on the license model, [License Services][License-Services] on the available services, and [License Files][License-Files] on how to generate encrypted license files.
-
-
-
 ## Documentation
 
-The [online LicenseKit documentation][Documentation] has articles, code examples, etc. to get you started with LicenseKit.
+The [online LicenseKit documentation][Documentation] a [getting-started guide][Getting-Started] and various articles that discuss the license model, as well as available services, encrypted license files, and integrations.
 
 
 
