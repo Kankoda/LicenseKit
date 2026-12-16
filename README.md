@@ -41,7 +41,7 @@ The [online LicenseKit documentation][Documentation] a [getting-started guide][G
 
 ## Demo Application
 
-The demo app lets you try out the library on iOS and macOS. Just open and run the `Demo` project.
+The Demo folder has a demo app that lets you test the library on iOS and macOS. Just open and run the `Demo` project.
 
 
 

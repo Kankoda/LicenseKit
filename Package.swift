@@ -20,8 +20,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LicenseKit",
-            url: "https://github.com/Kankoda/LicenseKit-Binaries/releases/download/2.4.2/LicenseKit.zip",
-            checksum: "ff62cde917865ca68ce52575aad3965144d4da6662826cfe28c20d548cf16e99"
+            url: "https://github.com/Kankoda/LicenseKit-Binaries/releases/download/2.4.3/LicenseKit.zip",
+            checksum: "d5db510f303efec6ce24f4c885b08505f3cc619c3be5175a3ff33ff2cd2031e9"
         )
     ]
 )
